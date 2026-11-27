@@ -1,0 +1,25 @@
+PRIYA SHARMA (SYNTHETIC PROFILE)
+Email: priya.sharma.demo@fairmatch.synthetic | Location: Remote / Seattle, WA
+
+PROFESSIONAL SUMMARY
+Machine Learning and NLP Applications Developer with 4 years of experience delivering production machine learning systems, transformer pipelines, and intelligent API endpoints. Strong background in Python, PyTorch, Hugging Face, and Scikit-learn.
+
+TECHNICAL SKILLS
+• Programming Languages: Python, SQL, R, Bash
+• Machine Learning & NLP: PyTorch, Hugging Face, Transformers, Scikit-learn, spaCy, NLTK, Pandas, NumPy
+• Web & Deployment: FastAPI, Docker, Flask, REST APIs, Git, Linux, AWS
+
+PROFESSIONAL EXPERIENCE
+Machine Learning Engineer | SemanticAI Labs (2022 - Present)
+• Trained, evaluated, and deployed BERT and RoBERTa transformer models for entity recognition and semantic search.
+• Wrapped deep learning inference pipelines into lightweight FastAPI REST services with Docker containerization.
+• Built automated data preprocessing workflows using Pandas and Scikit-learn for high-cardinality datasets.
+• Implemented model bias audits and calibration metrics to prevent demographic disparities in search outputs.
+
+Data Science Associate | DataCore Analytics (2020 - 2022)
+• Developed predictive classification models and natural language extractors using Python and PyTorch.
+• Collaborated with backend engineers to integrate model endpoints into customer-facing applications.
+
+EDUCATION & CERTIFICATIONS
+• Master of Science in Data Science | Pacific University (2020)
+• AWS Certified Machine Learning - Specialty

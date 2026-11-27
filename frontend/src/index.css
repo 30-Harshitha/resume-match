@@ -1,0 +1,149 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #F8FAFC;
+    color: #0F172A;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* High contrast default text */
+  h1, h2, h3, h4, h5, h6 {
+    color: #0F172A;
+    font-weight: 700;
+  }
+
+  p, span, li, label, div {
+    /* ensure strong contrast */
+    color-scheme: light;
+  }
+
+  input, textarea, select {
+    color: #0F172A;
+  }
+
+  ::placeholder, input::placeholder, textarea::placeholder {
+    color: #334155 !important;
+    opacity: 1 !important;
+    font-weight: 600 !important;
+  }
+
+  /* Custom subtle scrollbars */
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #E2E8F0;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #94A3B8;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #64748B;
+  }
+  /* Visible high-contrast focus indicators for keyboard navigation */
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 3px solid #1A746B !important;
+    outline-offset: 2px !important;
+  }
+
+  /* Respect user reduced motion preferences */
+  @media (prefers-reduced-motion: reduce) {
+    *, ::before, ::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer utilities {
+  .badge-strong {
+    @apply bg-emerald-100 text-emerald-900 border border-emerald-300 font-bold;
+  }
+  .badge-partial {
+    @apply bg-amber-100 text-amber-900 border border-amber-300 font-bold;
+  }
+  .badge-needed {
+    @apply bg-slate-200 text-slate-800 border border-slate-300 font-bold;
+  }
+}
+
+/* Bulletproof Institutional Palette (100% guaranteed in dev and production) */
+.bg-instNavy-950 { background-color: #070F1E !important; }
+.bg-instNavy-900 { background-color: #0A192F !important; }
+.bg-instNavy-850 { background-color: #0E2240 !important; }
+.bg-instNavy-800 { background-color: #132C52 !important; }
+.bg-instNavy-700 { background-color: #1A3B6E !important; }
+
+.text-instNavy-950 { color: #070F1E !important; }
+.text-instNavy-900 { color: #0A192F !important; }
+.text-instNavy-850 { color: #0E2240 !important; }
+.text-instNavy-800 { color: #132C52 !important; }
+
+.border-instNavy-900 { border-color: #0A192F !important; }
+.border-instNavy-850 { border-color: #0E2240 !important; }
+.border-instNavy-800 { border-color: #132C52 !important; }
+.border-instNavy-700 { border-color: #1A3B6E !important; }
+
+.bg-instGold-600 { background-color: #D97706 !important; }
+.bg-instGold-500 { background-color: #F59E0B !important; }
+.bg-instGold-400 { background-color: #FBBF24 !important; }
+.bg-instGold-300 { background-color: #FCD34D !important; }
+.bg-instGold-200 { background-color: #FDE68A !important; }
+.bg-instGold-100 { background-color: #FEF3C7 !important; }
+.bg-instGold-50  { background-color: #FFFBEB !important; }
+
+.text-instGold-600 { color: #D97706 !important; }
+.text-instGold-500 { color: #F59E0B !important; }
+.text-instGold-400 { color: #FBBF24 !important; }
+.text-instGold-300 { color: #FCD34D !important; }
+.text-instGold-200 { color: #FDE68A !important; }
+.text-instGold-100 { color: #FEF3C7 !important; }
+
+.border-instGold-500 { border-color: #F59E0B !important; }
+.border-instGold-400 { border-color: #FBBF24 !important; }
+.border-instGold-300 { border-color: #FCD34D !important; }
+.border-instGold-200 { border-color: #FDE68A !important; }
+
+.bg-instCream-50  { background-color: #FFFEFA !important; }
+.bg-instCream-100 { background-color: #FDFBF7 !important; }
+.bg-instCream-200 { background-color: #F8F5EE !important; }
+.bg-instCream-300 { background-color: #EFE9DD !important; }
+.bg-instCream-400 { background-color: #E2D9C8 !important; }
+
+.border-instCream-300 { border-color: #EFE9DD !important; }
+.border-instCream-400 { border-color: #E2D9C8 !important; }
+
+/* Legacy Fallback Classes mapped to Institutional Palette */
+.bg-deepTeal-950 { background-color: #070F1E !important; }
+.bg-deepTeal-900 { background-color: #0A192F !important; }
+.bg-deepTeal-850 { background-color: #0E2240 !important; }
+.bg-deepTeal-800 { background-color: #132C52 !important; }
+.bg-deepTeal-700 { background-color: #1A3B6E !important; }
+
+.text-deepTeal-950 { color: #070F1E !important; }
+.text-deepTeal-900 { color: #0A192F !important; }
+.text-deepTeal-850 { color: #0E2240 !important; }
+.text-deepTeal-800 { color: #132C52 !important; }
+
+.border-deepTeal-950 { border-color: #070F1E !important; }
+.border-deepTeal-900 { border-color: #0A192F !important; }
+.border-deepTeal-850 { border-color: #0E2240 !important; }
+.border-deepTeal-800 { border-color: #132C52 !important; }
+.border-deepTeal-700 { border-color: #1A3B6E !important; }
+
+.bg-navy-950 { background-color: #070F1E !important; }
+.bg-navy-900 { background-color: #0A1226 !important; }
+.bg-navy-850 { background-color: #0E1A38 !important; }
+.text-navy-950 { color: #070F1E !important; }
+.border-navy-800 { border-color: #14234B !important; }
+

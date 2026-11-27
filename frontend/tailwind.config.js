@@ -1,0 +1,95 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        instNavy: {
+          950: '#070F1E',
+          900: '#0A192F',
+          850: '#0E2240',
+          800: '#132C52',
+          700: '#1A3B6E',
+          600: '#234C8B',
+        },
+        instGold: {
+          600: '#D97706',
+          500: '#F59E0B',
+          400: '#FBBF24',
+          300: '#FCD34D',
+          200: '#FDE68A',
+          100: '#FEF3C7',
+          50: '#FFFBEB',
+        },
+        instCream: {
+          50: '#FFFEFA',
+          100: '#FDFBF7',
+          200: '#F8F5EE',
+          300: '#EFE9DD',
+          400: '#E2D9C8',
+        },
+        instSlate: {
+          900: '#0F172A',
+          800: '#1E293B',
+          700: '#334155',
+          600: '#475569',
+          500: '#64748B',
+        },
+        deepTeal: {
+          950: '#070F1E',
+          900: '#0A192F',
+          850: '#0E2240',
+          800: '#132C52',
+          700: '#1A3B6E',
+          600: '#234C8B',
+        },
+        turquoise: {
+          50: '#FFFBEB',
+          100: '#FEF3C7',
+          200: '#FDE68A',
+          300: '#FCD34D',
+          400: '#FBBF24',
+          500: '#F59E0B',
+          600: '#D97706',
+          700: '#B45309',
+          800: '#92400E',
+          900: '#78350F',
+        },
+        darkSlate: '#0F172A',
+        mutedGray: '#475569',
+        softBg: '#FDFBF7',
+        navy: {
+          950: '#070F1E',
+          900: '#0A192F',
+          850: '#0E2240',
+          800: '#132C52',
+          700: '#1A3B6E',
+        },
+        teal: {
+          50: '#F0FDFA',
+          100: '#CCFBF1',
+          400: '#2DD4BF',
+          500: '#14B8A6',
+          600: '#0D9488',
+          700: '#0F766E',
+        },
+        violet: {
+          50: '#F5F3FF',
+          100: '#EDE9FE',
+          500: '#8B5CF6',
+          600: '#7C3AED',
+          700: '#6D28D9',
+        },
+        canvas: '#F8FAFC',
+      },
+      fontFamily: {
+        sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+        serif: ['Georgia', 'Cambria', '"Times New Roman"', 'Times', 'serif'],
+      }
+    },
+  },
+  plugins: [],
+}
